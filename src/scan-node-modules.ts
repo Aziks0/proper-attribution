@@ -1,6 +1,8 @@
 import fs from 'fs';
 import * as p from 'path';
+
 import walkdir, { WalkEventListener } from 'walkdir';
+
 import { logError } from './utils/logging';
 
 /**

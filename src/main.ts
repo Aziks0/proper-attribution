@@ -1,7 +1,8 @@
+import * as p from 'path';
+
 import validatePath from './validate';
 import { getDevDependencies } from './analyse-package';
 import startAnalyse from './analyse-packages';
-import * as p from 'path';
 
 interface MainOptions {
   output: string;

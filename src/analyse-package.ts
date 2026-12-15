@@ -1,5 +1,6 @@
 import fs from 'fs';
 import * as p from 'path';
+
 import * as md from './utils/markdown';
 
 type TPeople = string | { name: string; email?: string; url?: string };

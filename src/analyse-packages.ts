@@ -1,9 +1,11 @@
-import scanNodeModules from './scan-node-modules';
-import { getPackageJsonContent, getPackageInfos } from './analyse-package';
-import * as md from './utils/markdown';
 import * as p from 'path';
 import fs from 'fs';
+
 import { WalkEventListener } from 'walkdir';
+
+import * as md from './utils/markdown';
+import { getPackageJsonContent, getPackageInfos } from './analyse-package';
+import scanNodeModules from './scan-node-modules';
 
 /**
  * Analyse recursively a `node_modules` folder, looking for `package.json`

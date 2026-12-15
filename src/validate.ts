@@ -1,5 +1,6 @@
 import fs from 'fs';
 import * as p from 'path';
+
 import { logError } from './utils/logging';
 
 /** Returns `void` if `error === 'ENOENT'`, exit with code 1 otherwise */
