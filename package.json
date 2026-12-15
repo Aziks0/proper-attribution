@@ -37,7 +37,7 @@
     "git-authors-cli": "^1.0.39",
     "ls-engines": "^0.6.5",
     "prettier": "^2.6.1",
-    "typescript": "^4.6.3",
+    "typescript": "^7",
     "@types/bun": "latest"
   },
   "dependencies": {
