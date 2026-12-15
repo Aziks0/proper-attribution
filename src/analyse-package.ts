@@ -196,7 +196,7 @@ const getPackageInfos = (path: string) => {
   path = p.join(dirname, licenseFileName);
   const buffer = fs.readFileSync(path);
   const text = buffer.toString();
-  markdownText += md.toCode(text);
+  markdownText += md.toCode(text, "text");
 
   return markdownText;
 };
