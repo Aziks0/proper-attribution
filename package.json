@@ -1,6 +1,6 @@
 {
   "name": "proper-attribution",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Give a proper attribution to the authors of the packages you use",
   "author": {
     "name": "Benjamin DIDIER",

@@ -34,7 +34,7 @@ file. To avoid this, you must run \`(npm|pnpm) prune\` before running this
 program.
 `;
 
-program.name('proper-attribution').description(description).version('1.0.0');
+program.name('proper-attribution').description(description).version('1.1.0');
 
 program
   .option(
