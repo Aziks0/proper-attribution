@@ -27,7 +27,6 @@
     "start": "ts-node ./src/index.ts",
     "format": "prettier --write ./src/**/*",
     "build": "tsc",
-    "prepare": "husky install",
     "attribution": "git-authors --ignore-pattern \"Benjamin DIDIER\" && pnpm prune && pnpm start"
   },
   "files": [
@@ -37,7 +36,6 @@
   "devDependencies": {
     "@types/node": "^17.0.23",
     "git-authors-cli": "^1.0.39",
-    "husky": "^7.0.4",
     "ls-engines": "^0.6.5",
     "prettier": "^2.6.1",
     "ts-node": "^10.7.0",
