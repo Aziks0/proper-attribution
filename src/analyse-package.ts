@@ -185,6 +185,7 @@ const getPackageInfos = (path: string) => {
   // Remove last `\`
   const lastBackslashIndex = markdownText.lastIndexOf('\\');
   markdownText = markdownText.slice(0, lastBackslashIndex);
+  markdownText = markdownText.trimEnd();
   markdownText += '\n\n';
 
   // License text
