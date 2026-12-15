@@ -28,7 +28,7 @@ enum MarkdownEmphasis {
  * @returns `text` formatted as a markdown header
  */
 const toHeader = (text: string, type: MarkdownHeaders) => {
-  return type + ' ' + text + '\n';
+  return type + ' ' + text + '\n\n';
 };
 
 /**
@@ -79,7 +79,7 @@ const toEmphasis = (text: string, type: MarkdownEmphasis) => {
  */
 const toCode = (text: string, language?: string) => {
   const code = '```';
-  return `${code}${language ?? ''}\n${text}\n${code}\n`;
+  return `${code}${language ?? ''}\n${text}\n${code}\n\n`;
 };
 
 export {

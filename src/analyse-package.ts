@@ -185,7 +185,7 @@ const getPackageInfos = (path: string) => {
   // Remove last `\`
   const lastBackslashIndex = markdownText.lastIndexOf('\\');
   markdownText = markdownText.slice(0, lastBackslashIndex);
-  markdownText += '\n';
+  markdownText += '\n\n';
 
   // License text
   const dirname = p.dirname(path);
